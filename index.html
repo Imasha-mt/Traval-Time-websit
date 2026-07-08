@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelTime - Explore Sri Lanka</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Travel<span>Time</span></h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="travel-guide.html">Travel Guide</a></li>
+                    <li><a href="vehicle-hire.html">Vehicle Hire</a></li>
+                    <li><a href="hotel-booking.html">Hotel Booking</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h2>Explore Sri Lanka Like Never Before</h2>
+            <p>Discover the beauty of Sri Lanka with exclusive travel guides, vehicle rentals, and luxury hotel bookings.</p>
+            <button class="cta-btn" onclick="scrollToSection('#categories')">Explore Now</button>
+        </div>
+    </section>
+
+    <section id="categories" class="section">
+        <h2>Our Services</h2>
+        <div class="card-container">
+            <a href="travel-guide.html" class="card">
+                <img src="images/destination1.jpg" alt="Travel Guide">
+                <h3>Travel Guide</h3>
+                <p>Explore iconic Sri Lankan destinations like Sigiriya, Kandy, and Colombo.</p>
+            </a>
+            <a href="vehicle-hire.html" class="card">
+                <img src="images/vehicle1.jpg" alt="Vehicle Hire">
+                <h3>Vehicle Hire</h3>
+                <p>Rent a luxury vehicle to travel around Sri Lanka comfortably.</p>
+            </a>
+            <a href="hotel-booking.html" class="card">
+                <img src="images/hotel1.jpg" alt="Hotel Booking">
+                <h3>Hotel Booking</h3>
+                <p>Book the best hotels and resorts in Sri Lanka for a memorable stay.</p>
+            </a>
+        </div>
+    </section>
+
+    <section id="testimonials" class="section">
+        <h2>What Our Clients Say</h2>
+        <div class="testimonial-container">
+            <div class="testimonial">
+                <p>"TravelTime made my trip to Sri Lanka unforgettable! The service was flawless."</p>
+                <h4>- Nimal S.</h4>
+            </div>
+            <div class="testimonial">
+                <p>"I rented a luxury car and had the best road trip around the island. Highly recommend!"</p>
+                <h4>- Priya W.</h4>
+            </div>
+            <div class="testimonial">
+                <p>"The hotel recommendations were spot on. I felt like royalty in Colombo!"</p>
+                <h4>- Sanjay R.</h4>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <p>We’d love to hear from you! Reach out to us for any inquiries or support.</p>
+        <div class="contact-details">
+            <p><strong>Email:</strong> support@traveltime.com</p>
+            <p><strong>Phone:</strong> +94 800 123 4567</p>
+            <p><strong>Address:</strong> 123 , Colombo, Sri Lanka</p>
+        </div>
+        <form class="contact-form">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your Name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Your Email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2024 TravelTime. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
